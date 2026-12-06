@@ -38,6 +38,11 @@ Rust exe의 직접 의존성
 - num-rational (MIT 또는 Apache-2.0)
 - rfd (MIT)
 - RustFFT (MIT 또는 Apache-2.0)
+- crossbeam-channel-0.5.17, keyboard-types-0.8.3, muda-0.22.2
+- tauri-winrt-notification-0.8.1, tray-icon-0.28.0
+- windows-0.61.3 및 windows-0.62.2와 windows-collections, windows-future,
+  windows-numerics, windows-threading, windows-version
+- 위 Windows 의존성의 원문 라이선스와 고지는 licenses/Rust-Windows-LICENSES.txt에 있습니다.
 - windows-sys (MIT 또는 Apache-2.0)
 
 
