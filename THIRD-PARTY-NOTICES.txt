@@ -1,0 +1,141 @@
+Nililia Downverter 제3자 구성요소 고지
+=====================================
+
+각 구성요소는 아래에 명시한 원래 라이선스로 배포합니다.
+앱 정보의 [제3자 라이선스 보기]에서 이 고지를 열 수 있습니다.
+설치 파일과 포터블 ZIP에는 licenses 폴더에 라이선스 전문과 빌드 정보가 포함됩니다.
+
+FFmpeg 7.1.1 (ffmpeg.exe, ffprobe.exe)
+- Gyan.dev Windows Essentials 정적 빌드. GNU GPL v3.
+- 원본 빌드 및 소스 안내
+  https://github.com/GyanD/codexffmpeg/releases/tag/7.1.1
+- 이 빌드에 대응하는 FFmpeg 소스
+  https://github.com/FFmpeg/FFmpeg/tree/db69d06eeeab4f46da15030a80d539efb4503ca8
+- Gyan.dev 빌드 및 포함 라이브러리 정보
+  https://www.gyan.dev/ffmpeg/builds/#libraries
+- GPL v3 전문과 빌드 설정은 licenses/FFmpeg-LICENSE-GPLv3.txt와
+  licenses/FFmpeg-build-README.txt에 있습니다.
+
+yt-dlp 2026.11.23 (yt-dlp.exe)
+- 자체 소스는 Unlicense, 동봉하는 Windows PyInstaller 실행 파일은
+  포함 구성요소와 함께 GPL v3 이상입니다.
+- 해당 버전 소스와 Windows 빌드
+  https://github.com/yt-dlp/yt-dlp/releases/tag/2026.11.23
+  https://github.com/yt-dlp/yt-dlp/tree/2026.11.23
+- 자세한 구성요소별 고지는 licenses/yt-dlp-THIRD-PARTY-LICENSES.txt에,
+  GPL v3 전문은 licenses/FFmpeg-LICENSE-GPLv3.txt에 있습니다.
+
+Deno 2.9.8 (deno.exe)
+- MIT License. Copyright the Deno authors.
+- 해당 버전 소스와 Windows 빌드
+  https://github.com/denoland/deno/releases/tag/v2.9.8
+  https://github.com/denoland/deno/tree/v2.9.8
+- 원문 라이선스와 저작권 고지는 licenses/Deno-LICENSE.md에 있습니다.
+
+Rust exe의 직접 의존성
+- eframe/egui, anyhow, regex, serde, serde_json, tempfile (MIT 또는 Apache-2.0)
+- chrono (MIT 또는 Apache-2.0)
+- num-rational (MIT 또는 Apache-2.0)
+- rfd (MIT)
+- RustFFT (MIT 또는 Apache-2.0)
+- windows-sys (MIT 또는 Apache-2.0)
+
+
+
+Pretendard v1.3.9 (Regular, Bold)
+https://github.com/orioncactus/pretendard/releases/tag/v1.3.9
+
+Copyright (c) 2021, Kil Hyung-jin (https://github.com/orioncactus/pretendard),
+with Reserved Font Name Pretendard.
+
+This Font Software is licensed under the SIL Open Font License, Version 1.1.
+This license is copied below, and is also available with a FAQ at:
+https://scripts.sil.org/OFL
+
+
+-----------------------------------------------------------
+SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
+-----------------------------------------------------------
+
+PREAMBLE
+The goals of the Open Font License (OFL) are to stimulate worldwide
+development of collaborative font projects, to support the font creation
+efforts of academic and linguistic communities, and to provide a free and
+open framework in which fonts may be shared and improved in partnership
+with others.
+
+The OFL allows the licensed fonts to be used, studied, modified and
+redistributed freely as long as they are not sold by themselves. The
+fonts, including any derivative works, can be bundled, embedded, 
+redistributed and/or sold with any software provided that any reserved
+names are not used by derivative works. The fonts and derivatives,
+however, cannot be released under any other type of license. The
+requirement for fonts to remain under this license does not apply
+to any document created using the fonts or their derivatives.
+
+DEFINITIONS
+"Font Software" refers to the set of files released by the Copyright
+Holder(s) under this license and clearly marked as such. This may
+include source files, build scripts and documentation.
+
+"Reserved Font Name" refers to any names specified as such after the
+copyright statement(s).
+
+"Original Version" refers to the collection of Font Software components as
+distributed by the Copyright Holder(s).
+
+"Modified Version" refers to any derivative made by adding to, deleting,
+or substituting -- in part or in whole -- any of the components of the
+Original Version, by changing formats or by porting the Font Software to a
+new environment.
+
+"Author" refers to any designer, engineer, programmer, technical
+writer or other person who contributed to the Font Software.
+
+PERMISSION & CONDITIONS
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of the Font Software, to use, study, copy, merge, embed, modify,
+redistribute, and sell modified and unmodified copies of the Font
+Software, subject to the following conditions:
+
+1) Neither the Font Software nor any of its individual components,
+in Original or Modified Versions, may be sold by itself.
+
+2) Original or Modified Versions of the Font Software may be bundled,
+redistributed and/or sold with any software, provided that each copy
+contains the above copyright notice and this license. These can be
+included either as stand-alone text files, human-readable headers or
+in the appropriate machine-readable metadata fields within text or
+binary files as long as those fields can be easily viewed by the user.
+
+3) No Modified Version of the Font Software may use the Reserved Font
+Name(s) unless explicit written permission is granted by the corresponding
+Copyright Holder. This restriction only applies to the primary font name as
+presented to the users.
+
+4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font
+Software shall not be used to promote, endorse or advertise any
+Modified Version, except to acknowledge the contribution(s) of the
+Copyright Holder(s) and the Author(s) or with their explicit written
+permission.
+
+5) The Font Software, modified or unmodified, in part or in whole,
+must be distributed entirely under this license, and must not be
+distributed under any other license. The requirement for fonts to
+remain under this license does not apply to any document created
+using the Font Software.
+
+TERMINATION
+This license becomes null and void if any of the above conditions are
+not met.
+
+DISCLAIMER
+THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
+DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
+OTHER DEALINGS IN THE FONT SOFTWARE.
