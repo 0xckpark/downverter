@@ -16,20 +16,20 @@ FFmpeg 7.1.1 (ffmpeg.exe, ffprobe.exe)
 - GPL v3 전문과 빌드 설정은 licenses/FFmpeg-LICENSE-GPLv3.txt와
   licenses/FFmpeg-build-README.txt에 있습니다.
 
-yt-dlp 2026.12.06 (yt-dlp.exe)
+yt-dlp 2026.12.12 (yt-dlp.exe)
 - 자체 소스는 Unlicense, 동봉하는 Windows PyInstaller 실행 파일은
   포함 구성요소와 함께 GPL v3 이상입니다.
 - 해당 버전 소스와 Windows 빌드
-  https://github.com/yt-dlp/yt-dlp/releases/tag/2026.12.06
-  https://github.com/yt-dlp/yt-dlp/tree/2026.12.06
+  https://github.com/yt-dlp/yt-dlp/releases/tag/2026.12.12
+  https://github.com/yt-dlp/yt-dlp/tree/2026.12.12
 - 자세한 구성요소별 고지는 licenses/yt-dlp-THIRD-PARTY-LICENSES.txt에,
   GPL v3 전문은 licenses/FFmpeg-LICENSE-GPLv3.txt에 있습니다.
 
-Deno 2.9.8 (deno.exe)
+Deno 2.9.10 (deno.exe)
 - MIT License. Copyright the Deno authors.
 - 해당 버전 소스와 Windows 빌드
-  https://github.com/denoland/deno/releases/tag/v2.9.8
-  https://github.com/denoland/deno/tree/v2.9.8
+  https://github.com/denoland/deno/releases/tag/v2.9.10
+  https://github.com/denoland/deno/tree/v2.9.10
 - 원문 라이선스와 저작권 고지는 licenses/Deno-LICENSE.md에 있습니다.
 
 한국어 자막 언어 이름
